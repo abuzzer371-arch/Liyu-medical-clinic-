@@ -1,0 +1,8 @@
+{
+  "name": "Liyu Medium Clinic",
+  "description": "A single-page bilingual clinical website for Liyu Medium Clinic in Addis Ababa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
